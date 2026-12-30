@@ -66,7 +66,7 @@ hotel-booking-eda/
 ## 🚀 How to Run Locally
 1. Clone this repository:
    ```bash
-   git clone [https://github.com](https://github.com/AMAN-PANDEY003/hotel-booking-eda)
+   git clone https://github.com/AMAN-PANDEY003/hotel-booking-eda
    ```
 2. Download `hotel_bookings.csv` from [Kaggle](https://www.kaggle.com/datasets/jessemostipak/hotel-booking-demand) and place it in your working directory.
 3. Install the required libraries:
