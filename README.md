@@ -3,7 +3,7 @@
 ## 📌 Project Overview
 An end-to-end data cleaning and exploratory data analysis (EDA) project examining over **119,000 booking records** across a **City Hotel** (Lisbon) and a **Resort Hotel** (Algarve) in Portugal. The goal is to uncover cancellation drivers, seasonal pricing patterns, and customer booking behaviors to support hotel revenue management decisions.
 
-* **Dataset Source:** [Hotel Booking Demand on Kaggle]([https://kaggle.com](https://www.kaggle.com/datasets/jessemostipak/hotel-booking-demand)) *(excluded from repository due to file size; download `hotel_bookings.csv` directly from Kaggle to run locally)*
+* **Dataset Source:** [Hotel Booking Demand on Kaggle]([https://www.kaggle.com/datasets/jessemostipak/hotel-booking-demand]) *(excluded from repository due to file size; download `hotel_bookings.csv` directly from Kaggle to run locally)*
 * **Tools Used:** Python (`Pandas`, `NumPy`, `Matplotlib`, `Seaborn`), Jupyter Notebook
 
 ---
@@ -66,9 +66,9 @@ hotel-booking-eda/
 ## 🚀 How to Run Locally
 1. Clone this repository:
    ```bash
-   git clone https://github.com
+   git clone [https://github.com](https://github.com/AMAN-PANDEY003/hotel-booking-eda)
    ```
-2. Download `hotel_bookings.csv` from [Kaggle](https://kaggle.com) and place it in your working directory.
+2. Download `hotel_bookings.csv` from [Kaggle](https://www.kaggle.com/datasets/jessemostipak/hotel-booking-demand) and place it in your working directory.
 3. Install the required libraries:
    ```bash
    pip install -r requirements.txt
