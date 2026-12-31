@@ -15,6 +15,7 @@ An end-to-end data cleaning and exploratory data analysis (EDA) project examinin
 
 ---
 
+
 ## 📊 Key Findings & Visuals
 
 ### 1. City Hotels Face Higher Cancellation Risk
